@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: aped-agent-runtime
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: APED_TOKEN_ID
+        value: "6"
